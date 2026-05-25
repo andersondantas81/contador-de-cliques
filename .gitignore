@@ -1,0 +1,42 @@
+# dependencias
+/node_modules
+/.pnp
+.pnp.js
+
+# diretorios de build e producao
+/build
+/dist
+/out
+/.next
+/.cache
+
+# logs de erro
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+npm-*-lock.yaml*
+
+# variaveis de ambiente e segredos
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# arquivos gerados pelo typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# arquivos gerados pelo sistema operacional
+.DS_Store
+Thumbs.db
+
+# pastas e arquivos de IDEs e editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.dll
+*.pyc
